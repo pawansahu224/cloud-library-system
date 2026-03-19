@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "349158391881",
+    "project_id": "libarary-system-ae92c",
+    "storage_bucket": "libarary-system-ae92c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:349158391881:android:2c5ea74ee241591747bf98",
+        "android_client_info": {
+          "package_name": "com.example.library_system"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "349158391881-qb7m4qlrudjs8a252u8aunu1gr0l6atf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUY018-BNbn4ylx9QJ1jovwOknW6ZQpQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "349158391881-qb7m4qlrudjs8a252u8aunu1gr0l6atf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
